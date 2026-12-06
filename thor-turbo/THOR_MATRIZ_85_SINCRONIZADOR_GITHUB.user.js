@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         THOR - Matriz 8.5 sincronizar GitHub
 // @namespace    thor.lototurbo.sync
-// @version      1.1.0
+// @version      1.1.1
 // @description  Publica no Thor-Teste os resultados ja capturados pela Matriz 8.5
 // @match        https://turbo.lotobanca.com/loto-turbo/resultados*
 // @run-at       document-idle
@@ -97,7 +97,11 @@
     busy = true;
     try {
       const current = await api('GET', URL + '?ref=' + encodeURIComponent(BRANCH) + '&v=' + Date.now(), token);
-      const database = decodeBase64(current.content);
+      if (!current.sha) throw new Error('GitHub não informou a revisão de resultados.json');
+      const arquivo = current.encoding === 'base64' && current.content ? current : await api('GET',
+        'https://api.github.com/repos/siranildo518-coder/Thor-Teste/git/blobs/' + current.sha, token);
+      if (arquivo.encoding !== 'base64' || !arquivo.content) throw new Error('GitHub não retornou a base de resultados');
+      const database = decodeBase64(arquivo.content);
       if (!Array.isArray(database.records)) throw new Error('Formato de resultados.json desconhecido');
       // Preserva integralmente os registros existentes, inclusive entradas antigas.
       const existing = new Map(database.records.filter(valid).map((row, i) => [identity(row), i]));
