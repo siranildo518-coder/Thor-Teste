@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Thor Turbo - Enviar Matriz 8.5 ao GitHub
 // @namespace    thor.lototurbo
-// @version      1.0.0
+// @version      1.0.1
 // @description  Sincroniza apenas resultados da Matriz 8.5; exige token GitHub com permissao limitada.
 // @match        https://turbo.lotobanca.com/loto-turbo/resultados*
 // @run-at       document-idle
@@ -36,7 +36,12 @@ async function sync(force=false){
  try{
    for(let attempt=0;attempt<2;attempt++){
      const remote=await request('GET',API+'?t='+Date.now(),token);
-     const data=JSON.parse(base64ToUtf8(remote.content));
+     if(!remote.sha)throw Error('GitHub não informou a revisão de resultados.json');
+     const arquivo=remote.encoding==='base64'&&remote.content ? remote : await request('GET',
+       'https://api.github.com/repos/siranildo518-coder/Thor-Teste/git/blobs/'+remote.sha,token);
+     if(arquivo.encoding!=='base64'||!arquivo.content)throw Error('GitHub não retornou a base de resultados');
+     const data=JSON.parse(base64ToUtf8(arquivo.content));
+     if(!Array.isArray(data.records))throw Error('Formato de resultados.json desconhecido');
      const merged=new Map((data.records||[]).map(r=>[key(r),r]));
      let added=0;for(const r of local){if(!merged.has(key(r))){merged.set(key(r),r);added++}}
      if(!added){lastSignature=sig;lastSuccess=Date.now();status('GitHub em dia • '+merged.size+' registros');break}
