@@ -208,6 +208,9 @@ jobs:
                   found.add((name,2 if name=='Dupla Sena Turbo' and str(row.get('sorteio'))=='2' else 1))
           missing=required-found
           if missing:
+              if now < target+datetime.timedelta(minutes=5):
+                  print('Resultados pendentes dentro da tolerância de cinco minutos:',sorted(missing))
+                  raise SystemExit(0)
               print('Pendentes para',target.isoformat(),':',sorted(missing))
           raise SystemExit(bool(missing))
           PY
