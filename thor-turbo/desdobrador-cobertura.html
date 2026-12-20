@@ -1,0 +1,12 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thor Turbo</title><body><script>
+(async()=>{try{
+const response=await fetch('./THOR_TURBO_V112_COM_TESTADOR-2.html',{cache:'no-store'});
+if(!response.ok)throw Error('HTTP '+response.status);
+let html=await response.text();
+const old="if(!best)throw Error('Não foi possível formar todos os jogos sem repetir. Reduza a quantidade e tente novamente.');return best}";
+const next="if(!best||bestGap>1)throw Error('Não foi possível equilibrar as variáveis sem repetir jogos. Tente novamente.');return best}";
+if(html.includes(old))html=html.replace(old,next);
+else if(!html.includes(next))throw Error('Gerador não identificado');
+document.open();document.write(html);document.close();
+}catch(e){document.body.textContent='Não foi possível abrir Thor Turbo: '+e.message}})();
+</script></body></html>
