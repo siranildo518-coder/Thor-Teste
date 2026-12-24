@@ -1,7 +1,23 @@
 {
   "tipo": "THOR_MATRIZ_85",
-  "dataExportacao": "2026-12-24T10:01:08.650290Z",
+  "dataExportacao": "2026-12-24T11:04:51.055829Z",
   "records": [
+    {
+      "modalidade": "Dia de Sorte Turbo",
+      "concurso": "5668",
+      "data": "2026-12-24",
+      "horario": "08:00",
+      "scheduledAt": "2026-12-24T11:00:00.000Z",
+      "dezenas": [
+        1,
+        10,
+        17,
+        20,
+        24,
+        25,
+        29
+      ]
+    },
     {
       "modalidade": "Dia de Sorte Turbo",
       "concurso": "5667",
@@ -19825,6 +19841,37 @@
         23
       ],
       "scheduledAt": "2026-11-02T09:00:00.000Z"
+    },
+    {
+      "modalidade": "Dupla Sena Turbo",
+      "concurso": "5743",
+      "data": "2026-12-24",
+      "horario": "08:00",
+      "scheduledAt": "2026-12-24T11:00:00.000Z",
+      "dezenas": [
+        2,
+        12,
+        16,
+        22,
+        34,
+        35
+      ]
+    },
+    {
+      "modalidade": "Dupla Sena Turbo",
+      "concurso": "5743",
+      "data": "2026-12-24",
+      "horario": "08:00",
+      "scheduledAt": "2026-12-24T11:00:00.000Z",
+      "dezenas": [
+        5,
+        7,
+        17,
+        31,
+        39,
+        41
+      ],
+      "sorteio": 2
     },
     {
       "modalidade": "Dupla Sena Turbo",
@@ -58314,6 +58361,30 @@
     },
     {
       "modalidade": "Lotofácil Turbo",
+      "concurso": "5748",
+      "data": "2026-12-24",
+      "horario": "08:00",
+      "scheduledAt": "2026-12-24T11:00:00.000Z",
+      "dezenas": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        16,
+        18,
+        20,
+        21,
+        23,
+        24
+      ]
+    },
+    {
+      "modalidade": "Lotofácil Turbo",
       "concurso": "5747",
       "data": "2026-12-24",
       "horario": "07:00",
@@ -88191,6 +88262,35 @@
         24
       ],
       "scheduledAt": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "modalidade": "Lotomania Turbo",
+      "concurso": "5745",
+      "data": "2026-12-24",
+      "horario": "08:00",
+      "scheduledAt": "2026-12-24T11:00:00.000Z",
+      "dezenas": [
+        5,
+        16,
+        32,
+        33,
+        36,
+        43,
+        44,
+        50,
+        53,
+        60,
+        68,
+        71,
+        73,
+        79,
+        82,
+        83,
+        84,
+        89,
+        92,
+        98
+      ]
     },
     {
       "modalidade": "Lotomania Turbo",
@@ -124183,6 +124283,21 @@
     },
     {
       "modalidade": "Mega-Sena Turbo",
+      "concurso": "5747",
+      "data": "2026-12-24",
+      "horario": "08:00",
+      "scheduledAt": "2026-12-24T11:00:00.000Z",
+      "dezenas": [
+        10,
+        17,
+        32,
+        46,
+        52,
+        55
+      ]
+    },
+    {
+      "modalidade": "Mega-Sena Turbo",
       "concurso": "5746",
       "data": "2026-12-24",
       "horario": "07:00",
@@ -142825,6 +142940,20 @@
         58
       ],
       "scheduledAt": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "modalidade": "Quina Turbo",
+      "concurso": "5746",
+      "data": "2026-12-24",
+      "horario": "08:00",
+      "scheduledAt": "2026-12-24T11:00:00.000Z",
+      "dezenas": [
+        41,
+        51,
+        52,
+        69,
+        78
+      ]
     },
     {
       "modalidade": "Quina Turbo",
