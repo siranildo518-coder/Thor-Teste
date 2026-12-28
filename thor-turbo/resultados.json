@@ -1,6 +1,6 @@
 {
   "tipo": "THOR_MATRIZ_85",
-  "dataExportacao": "2026-12-28T03:01:10.947938Z",
+  "dataExportacao": "2026-12-28T04:00:42.303961Z",
   "records": [
     {
       "modalidade": "Dia de Sorte Turbo",
@@ -21249,6 +21249,37 @@
         23
       ],
       "scheduledAt": "2026-11-02T09:00:00.000Z"
+    },
+    {
+      "modalidade": "Dupla Sena Turbo",
+      "concurso": "5832",
+      "data": "2026-12-28",
+      "horario": "01:00",
+      "scheduledAt": "2026-12-28T04:00:00.000Z",
+      "dezenas": [
+        1,
+        12,
+        14,
+        16,
+        27,
+        49
+      ]
+    },
+    {
+      "modalidade": "Dupla Sena Turbo",
+      "concurso": "5832",
+      "data": "2026-12-28",
+      "horario": "01:00",
+      "scheduledAt": "2026-12-28T04:00:00.000Z",
+      "dezenas": [
+        11,
+        21,
+        23,
+        29,
+        42,
+        44
+      ],
+      "sorteio": 2
     },
     {
       "modalidade": "Dupla Sena Turbo",
@@ -62494,6 +62525,30 @@
       ],
       "scheduledAt": "2026-11-02T10:00:00.000Z",
       "sorteio": 2
+    },
+    {
+      "modalidade": "Lotofácil Turbo",
+      "concurso": "5837",
+      "data": "2026-12-28",
+      "horario": "01:00",
+      "scheduledAt": "2026-12-28T04:00:00.000Z",
+      "dezenas": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        18,
+        19,
+        24
+      ]
     },
     {
       "modalidade": "Lotofácil Turbo",
@@ -133083,6 +133138,21 @@
     },
     {
       "modalidade": "Mega-Sena Turbo",
+      "concurso": "5836",
+      "data": "2026-12-28",
+      "horario": "01:00",
+      "scheduledAt": "2026-12-28T04:00:00.000Z",
+      "dezenas": [
+        2,
+        31,
+        37,
+        39,
+        50,
+        58
+      ]
+    },
+    {
+      "modalidade": "Mega-Sena Turbo",
       "concurso": "5835",
       "data": "2026-12-28",
       "horario": "00:00",
@@ -153060,6 +153130,20 @@
         58
       ],
       "scheduledAt": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "modalidade": "Quina Turbo",
+      "concurso": "5835",
+      "data": "2026-12-28",
+      "horario": "01:00",
+      "scheduledAt": "2026-12-28T04:00:00.000Z",
+      "dezenas": [
+        10,
+        17,
+        37,
+        58,
+        61
+      ]
     },
     {
       "modalidade": "Quina Turbo",
