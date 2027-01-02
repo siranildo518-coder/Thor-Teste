@@ -1,7 +1,23 @@
 {
   "tipo": "THOR_MATRIZ_85",
-  "dataExportacao": "2027-01-02T16:00:58.323565Z",
+  "dataExportacao": "2027-01-02T17:01:43.224434Z",
   "records": [
+    {
+      "modalidade": "Dia de Sorte Turbo",
+      "concurso": "5890",
+      "data": "2027-01-02",
+      "horario": "14:00",
+      "scheduledAt": "2027-01-02T17:00:00.000Z",
+      "dezenas": [
+        1,
+        4,
+        7,
+        15,
+        16,
+        19,
+        24
+      ]
+    },
     {
       "modalidade": "Dia de Sorte Turbo",
       "concurso": "5889",
@@ -23377,6 +23393,37 @@
         23
       ],
       "scheduledAt": "2026-11-02T09:00:00.000Z"
+    },
+    {
+      "modalidade": "Dupla Sena Turbo",
+      "concurso": "5965",
+      "data": "2027-01-02",
+      "horario": "14:00",
+      "scheduledAt": "2027-01-02T17:00:00.000Z",
+      "dezenas": [
+        8,
+        16,
+        18,
+        21,
+        39,
+        40
+      ]
+    },
+    {
+      "modalidade": "Dupla Sena Turbo",
+      "concurso": "5965",
+      "data": "2027-01-02",
+      "horario": "14:00",
+      "scheduledAt": "2027-01-02T17:00:00.000Z",
+      "dezenas": [
+        5,
+        7,
+        29,
+        31,
+        35,
+        42
+      ],
+      "sorteio": 2
     },
     {
       "modalidade": "Dupla Sena Turbo",
@@ -68748,6 +68795,30 @@
     },
     {
       "modalidade": "Lotofácil Turbo",
+      "concurso": "5970",
+      "data": "2027-01-02",
+      "horario": "14:00",
+      "scheduledAt": "2027-01-02T17:00:00.000Z",
+      "dezenas": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        15,
+        16,
+        17,
+        18,
+        19,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "modalidade": "Lotofácil Turbo",
       "concurso": "5969",
       "data": "2027-01-02",
       "horario": "13:00",
@@ -103953,6 +104024,35 @@
         24
       ],
       "scheduledAt": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "modalidade": "Lotomania Turbo",
+      "concurso": "5967",
+      "data": "2027-01-02",
+      "horario": "14:00",
+      "scheduledAt": "2027-01-02T17:00:00.000Z",
+      "dezenas": [
+        7,
+        8,
+        19,
+        20,
+        24,
+        35,
+        36,
+        47,
+        49,
+        55,
+        57,
+        58,
+        65,
+        71,
+        72,
+        76,
+        77,
+        82,
+        86,
+        100
+      ]
     },
     {
       "modalidade": "Lotomania Turbo",
@@ -146383,6 +146483,21 @@
     },
     {
       "modalidade": "Mega-Sena Turbo",
+      "concurso": "5969",
+      "data": "2027-01-02",
+      "horario": "14:00",
+      "scheduledAt": "2027-01-02T17:00:00.000Z",
+      "dezenas": [
+        4,
+        9,
+        14,
+        38,
+        44,
+        55
+      ]
+    },
+    {
+      "modalidade": "Mega-Sena Turbo",
       "concurso": "5968",
       "data": "2027-01-02",
       "horario": "13:00",
@@ -168355,6 +168470,20 @@
         58
       ],
       "scheduledAt": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "modalidade": "Quina Turbo",
+      "concurso": "5968",
+      "data": "2027-01-02",
+      "horario": "14:00",
+      "scheduledAt": "2027-01-02T17:00:00.000Z",
+      "dezenas": [
+        6,
+        23,
+        48,
+        65,
+        80
+      ]
     },
     {
       "modalidade": "Quina Turbo",
